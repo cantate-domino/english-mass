@@ -1,7 +1,7 @@
 /* English Mass · St. Joseph Convent – ALL the content of both pages (index.html: Mass texts, songs.html: songs & practice).
    Edited with editor.html (or by hand). Structure: days -> items (celebrations) -> blocks. "updated" is shown on both pages. */
 window.LIT_DATA = {
- "updated": "20 Nov 2026, 17:02 (UTC+7)",
+ "updated": "12 Dec 2026, 13:02 (UTC+7)",
  "days": [
   {
    "date": "2026-10-10",
@@ -29592,6 +29592,13455 @@ window.LIT_DATA = {
        "youtube": "https://youtu.be/vYgddK6KZYg",
        "start": 7,
        "num": 69
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title_en": "Saint Stephen, the First Martyr",
+   "note_en": "Feast",
+   "color": "red",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "proper": true,
+       "keep": false,
+       "cite": ""
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Gloria",
+       "vi": "Kinh Vinh danh",
+       "id": "gloria"
+      },
+      {
+       "k": "r",
+       "en": "Then, when it is prescribed, this hymn is either sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Glory to God in the highest,\nand on earth peace to people of good will.\nWe praise you,\nwe bless you,\nwe adore you,\nwe glorify you,\nwe give you thanks for your great glory,\nLord God, heavenly King,\nO God, almighty Father.\nLord Jesus Christ, Only Begotten Son,\nLord God, Lamb of God, Son of the Father,\nyou take away the sins of the world,\nhave mercy on us;\nyou take away the sins of the world,\nreceive our prayer;\nyou are seated at the right hand of the Father,\nhave mercy on us.\nFor you alone are the Holy One,\nyou alone are the Lord,\nyou alone are the Most High,\nJesus Christ,\nwith the Holy Spirit,\nin the glory of God the Father.\nAmen."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Gloria in excelsis",
+       "text": "Gloria in excelsis Deo et in terra pax hominibus bonae voluntatis. Laudamus te, benedicimus te, adoramus te, glorificamus te, gratias agimus tibi propter magnam gloriam tuam, Domine Deus, Rex caelestis, Deus Pater omnipotens.\nDomine Fili unigenite, Iesu Christe, Domine Deus, Agnus Dei, Filius Patris, qui tollis peccata mundi, miserere nobis; qui tollis peccata mundi, suscipe deprecationem nostram. Qui sedes ad dexteram Patris, miserere nobis.\nQuoniam tu solus Sanctus, tu solus Dominus, tu solus Altissimus, Iesu Christe, cum Sancto Spiritu: in gloria Dei Patris. Amen."
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "When this hymn is concluded, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "Acts 6:8-10; 7:54-59",
+       "lang": "EN",
+       "incipit_en": "A reading from the Acts of the Apostles",
+       "chunks": [
+        [
+         "",
+         "Stephen, filled with grace and power,\nwas working great wonders and signs among the people.\nCertain members of the so-called Synagogue of Freedmen,\nCyrenians, and Alexandrians,\nand people from Cilicia and Asia,\ncame forward and debated with Stephen,\nbut they could not withstand the wisdom and the spirit with which he spoke.",
+         ""
+        ],
+        [
+         "",
+         "When they heard this, they were infuriated,\nand they ground their teeth at him.\nBut he, filled with the Holy Spirit,\nlooked up intently to heaven\nand saw the glory of God and Jesus standing at the right hand of God,\nand he said,\n“Behold, I see the heavens opened and the Son of Man\nstanding at the right hand of God.”\nBut they cried out in a loud voice, covered their ears,\nand rushed upon him together.\nThey threw him out of the city, and began to stone him.\nThe witnesses laid down their cloaks\nat the feet of a young man named Saul.\nAs they were stoning Stephen, he called out\n“Lord Jesus, receive my spirit.”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Psalm 31:3cd-4, 6 and 8ab, 16bc and 17",
+       "lang": "EN",
+       "refrain_en": "Into your hands, O Lord, I commend my spirit.",
+       "chunks": [
+        [
+         "",
+         "Be my rock of refuge,\na stronghold to give me safety.\nYou are my rock and my fortress;\nfor your name’s sake you will lead and guide me.",
+         ""
+        ],
+        [
+         "",
+         "Into your hands I commend my spirit;\nyou will redeem me, O LORD, O faithful God.\nI will rejoice and be glad because of your mercy.",
+         ""
+        ],
+        [
+         "",
+         "Rescue me from the clutches of my enemies and my persecutors.\nLet your face shine upon your servant;\nsave me in your kindness.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "Psalm 118:26a, 27a"
+      },
+      {
+       "k": "music",
+       "pdf": {
+        "title": "Sung: Sing Halleluia",
+        "sheet": "sheets/sing-halleluia.png",
+        "narrow": "sheets/sing-halleluia-narrow.png",
+        "part": "alleluia",
+        "composer": "",
+        "text": "Verse: Blessed is he who comes in the name of the LORD: the LORD is God and has given us light. (Psalm 118:26a, 27a)"
+       }
+      },
+      {
+       "k": "alv",
+       "text": "Blessed is he who comes in the name of the LORD:\nthe LORD is God and has given us light.",
+       "sung": true
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to Matthew."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "Matthew",
+       "kind": "gospel",
+       "cite": "Matthew 10:17-22",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "Jesus said to his disciples:\n“Beware of men, for they will hand you over to courts\nand scourge you in their synagogues,\nand you will be led before governors and kings for my sake\nas a witness before them and the pagans.\nWhen they hand you over,\ndo not worry about how you are to speak\nor what you are to say.\nYou will be given at that moment what you are to say.\nFor it will not be you who speak\nbut the Spirit of your Father speaking through you.\nBrother will hand over brother to death,\nand the father his child;\nchildren will rise up against parents and have them put to death.\nYou will be hated by all because of my name,\nbut whoever endures to the end will be saved.”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "title_en": "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+   "note_en": "Memorial",
+   "color": "white",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": "Lời nguyện Nhập lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "1 John 2:22-28",
+       "lang": "EN",
+       "incipit_en": "A reading from the first Letter of Saint John",
+       "chunks": [
+        [
+         "",
+         "Beloved:\nWho is the liar?\nWhoever denies that Jesus is the Christ.\nWhoever denies the Father and the Son, this is the antichrist.\nAnyone who denies the Son does not have the Father,\nbut whoever confesses the Son has the Father as well.\nLet what you heard from the beginning remain in you.\nIf what you heard from the beginning remains in you,\nthen you will remain in the Son and in the Father.\nAnd this is the promise that he made us: eternal life.\nI write you these things about those who would deceive you.\nAs for you,\nthe anointing that you received from him remains in you,\nso that you do not need anyone to teach you.\nBut his anointing teaches you about everything and is true and not false;\njust as it taught you, remain in him.",
+         ""
+        ],
+        [
+         "",
+         "And now, children, remain in him,\nso that when he appears we may have confidence\nand not be put to shame by him at his coming.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Psalm 98:1, 2-3ab, 3cd-4",
+       "lang": "EN",
+       "refrain_en": "All the ends of the earth have seen the saving power of God.",
+       "chunks": [
+        [
+         "",
+         "Sing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.",
+         ""
+        ],
+        [
+         "",
+         "The LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.",
+         ""
+        ],
+        [
+         "",
+         "All the ends of the earth have seen\nthe salvation by our God.\nSing joyfully to the LORD, all you lands;\nbreak into song; sing praise.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "Hebrews 1:1-2"
+      },
+      {
+       "k": "alv",
+       "text": "In times past, God spoke to our ancestors through the prophets:\nin these last days, he has spoken to us through his Son.",
+       "sung": false
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to John."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "John",
+       "kind": "gospel",
+       "cite": "John 1:19-28",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "This is the testimony of John.\nWhen the Jews from Jerusalem sent priests and Levites to him\nto ask him, “Who are you?”\nhe admitted and did not deny it, but admitted,\n“I am not the Christ.”\nSo they asked him,\n“What are you then? Are you Elijah?”\nAnd he said, “I am not.”\n“Are you the Prophet?”\nHe answered, “No.”\nSo they said to him,\n“Who are you, so we can give an answer to those who sent us?\nWhat do you have to say for yourself?”\nHe said:\n“I am the voice of one crying out in the desert,\n‘Make straight the way of the Lord,’\nas Isaiah the prophet said.”\nSome Pharisees were also sent.\nThey asked him,\n“Why then do you baptize\nif you are not the Christ or Elijah or the Prophet?”\nJohn answered them,\n“I baptize with water;\nbut there is one among you whom you do not recognize,\nthe one who is coming after me,\nwhose sandal strap I am not worthy to untie.”\nThis happened in Bethany across the Jordan,\nwhere John was baptizing.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "title_en": "Saturday after the Epiphany",
+   "note_en": "Christmas Time",
+   "color": "white",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": "Lời nguyện Nhập lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "1 John 5:14-21",
+       "lang": "EN",
+       "incipit_en": "A reading from the first Letter of Saint John",
+       "chunks": [
+        [
+         "",
+         "Beloved:\nWe have this confidence in him\nthat if we ask anything according to his will, he hears us.\nAnd if we know that he hears us in regard to whatever we ask,\nwe know that what we have asked him for is ours.\nIf anyone sees his brother sinning, if the sin is not deadly,\nhe should pray to God and he will give him life.\nThis is only for those whose sin is not deadly.\nThere is such a thing as deadly sin,\nabout which I do not say that you should pray.\nAll wrongdoing is sin, but there is sin that is not deadly.",
+         ""
+        ],
+        [
+         "",
+         "We know that anyone begotten by God does not sin;\nbut the one begotten by God he protects,\nand the Evil One cannot touch him.\nWe know that we belong to God,\nand the whole world is under the power of the Evil One.\nWe also know that the Son of God has come\nand has given us discernment to know the one who is true.\nAnd we are in the one who is true,\nin his Son Jesus Christ.\nHe is the true God and eternal life.\nChildren, be on your guard against idols.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Psalm 149:1-2, 3-4, 5-6a and 9b",
+       "lang": "EN",
+       "refrain_en": "The Lord takes delight in his people.",
+       "chunks": [
+        [
+         "",
+         "Sing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.",
+         ""
+        ],
+        [
+         "",
+         "Let them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.",
+         ""
+        ],
+        [
+         "",
+         "Let the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "Matthew 4:16"
+      },
+      {
+       "k": "alv",
+       "text": "The people who sit in darkness have seen a great light,\non those dwelling in a land overshadowed by death\nlight has arisen.",
+       "sung": false
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to John."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "John",
+       "kind": "gospel",
+       "cite": "John 3:22-30",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "Jesus and his disciples went into the region of Judea,\nwhere he spent some time with them baptizing.\nJohn was also baptizing in Aenon near Salim,\nbecause there was an abundance of water there,\nand people came to be baptized,\nfor John had not yet been imprisoned.\nNow a dispute arose between the disciples of John and a Jew\nabout ceremonial washings.\nSo they came to John and said to him,\n“Rabbi, the one who was with you across the Jordan,\nto whom you testified,\nhere he is baptizing and everyone is coming to him.”\nJohn answered and said,\n“No one can receive anything except what has been given from heaven.\nYou yourselves can testify that I said that I am not the Christ,\nbut that I was sent before him.\nThe one who has the bride is the bridegroom;\nthe best man, who stands and listens for him,\nrejoices greatly at the bridegroom’s voice.\nSo this joy of mine has been made complete.\nHe must increase; I must decrease.”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "title_en": "Saturday of the First Week in Ordinary Time",
+   "note_en": "",
+   "color": "green",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": "Lời nguyện Nhập lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "Hebrews 4:12-16",
+       "lang": "EN",
+       "incipit_en": "A reading from the Letter to the Hebrews",
+       "chunks": [
+        [
+         "",
+         "The word of God is living and effective,\nsharper than any two-edged sword,\npenetrating even between soul and spirit,\njoints and marrow,\nand able to discern reflections and thoughts of the heart.\nNo creature is concealed from him,\nbut everything is naked and exposed to the eyes of him\nto whom we must render an account.",
+         ""
+        ],
+        [
+         "",
+         "Since we have a great high priest who has passed through the heavens,\nJesus, the Son of God,\nlet us hold fast to our confession.\nFor we do not have a high priest\nwho is unable to sympathize with our weaknesses,\nbut one who has similarly been tested in every way,\nyet without sin.\nSo let us confidently approach the throne of grace\nto receive mercy and to find grace for timely help.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Psalm 19:8, 9, 10, 15",
+       "lang": "EN",
+       "refrain_en": "Your words, Lord, are Spirit and life.",
+       "chunks": [
+        [
+         "",
+         "The law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.",
+         ""
+        ],
+        [
+         "",
+         "The precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.",
+         ""
+        ],
+        [
+         "",
+         "The fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.",
+         ""
+        ],
+        [
+         "",
+         "Let the words of my mouth and the thought of my heart\nfind favor before you,\nO LORD, my rock and my redeemer.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "Luke 4:18"
+      },
+      {
+       "k": "alv",
+       "text": "The Lord sent me to bring glad tidings to the poor\nand to proclaim liberty to captives.",
+       "sung": false
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to Mark."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "Mark",
+       "kind": "gospel",
+       "cite": "Mark 2:13-17",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "Jesus went out along the sea.\nAll the crowd came to him and he taught them.\nAs he passed by, he saw Levi, son of Alphaeus,\nsitting at the customs post.\nJesus said to him, “Follow me.”\nAnd he got up and followed Jesus.\nWhile he was at table in his house,\nmany tax collectors and sinners sat with Jesus and his disciples;\nfor there were many who followed him.\nSome scribes who were Pharisees saw that Jesus was eating with sinners\nand tax collectors and said to his disciples,\n“Why does he eat with tax collectors and sinners?”\nJesus heard this and said to them,\n“Those who are well do not need a physician, but the sick do.\nI did not come to call the righteous but sinners.”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "title_en": "Saturday of the Second Week in Ordinary Time",
+   "note_en": "",
+   "color": "green",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": "Lời nguyện Nhập lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "Hebrews 9:2-3, 11-14",
+       "lang": "EN",
+       "incipit_en": "A reading from the Letter to the Hebrews",
+       "chunks": [
+        [
+         "",
+         "A tabernacle was constructed, the outer one,\nin which were the lampstand, the table, and the bread of offering;\nthis is called the Holy Place.\nBehind the second veil was the tabernacle called the Holy of Holies.",
+         ""
+        ],
+        [
+         "",
+         "But when Christ came as high priest of the good things that have come to be,\npassing through the greater and more perfect tabernacle not made by hands,\nthat is, not belonging to this creation,\nhe entered once for all into the sanctuary,\nnot with the blood of goats and calves but with his own Blood,\nthus obtaining eternal redemption.\nFor if the blood of goats and bulls and the sprinkling of a heifer’s ashes\ncan sanctify those who are defiled\nso that their flesh is cleansed,\nhow much more will the Blood of Christ,\nwho through the eternal spirit offered himself unblemished to God,\ncleanse our consciences from dead works to worship the living God.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Psalm 47:2-3, 6-7, 8-9",
+       "lang": "EN",
+       "refrain_en": "God mounts his throne to shouts of joy: a blare of trumpets for the Lord.",
+       "chunks": [
+        [
+         "",
+         "All you peoples, clap your hands,\nshout to God with cries of gladness,\nFor the LORD, the Most High, the awesome,\nis the great king over all the earth.",
+         ""
+        ],
+        [
+         "",
+         "God mounts his throne amid shouts of joy;\nthe LORD, amid trumpet blasts.\nSing praise to God, sing praise;\nsing praise to our king, sing praise.",
+         ""
+        ],
+        [
+         "",
+         "For king of all the earth is God:\nsing hymns of praise.\nGod reigns over the nations,\nGod sits upon his holy throne.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "See Acts 16:14b"
+      },
+      {
+       "k": "alv",
+       "text": "Open our hearts, O Lord,\nto listen to the words of your Son.",
+       "sung": false
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to Mark."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "Mark",
+       "kind": "gospel",
+       "cite": "Mark 3:20-21",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "Jesus came with his disciples into the house.\nAgain the crowd gathered,\nmaking it impossible for them even to eat.\nWhen his relatives heard of this they set out to seize him,\nfor they said, “He is out of his mind.”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "title_en": "Saturday of the Third Week in Ordinary Time",
+   "note_en": "",
+   "color": "green",
+   "items": [
+    {
+     "kind": "mass",
+     "t": "00:00",
+     "time": "",
+     "en": "Holy Mass",
+     "blocks": [
+      {
+       "k": "h",
+       "en": "The Introductory Rites",
+       "vi": "Nghi thức Đầu lễ",
+       "id": "intro"
+      },
+      {
+       "k": "r",
+       "en": "When the people are gathered, the Priest approaches the altar with the ministers while the Entrance Chant is sung.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Entrance Chant",
+       "partVi": "Ca Nhập lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "entrance"
+      },
+      {
+       "k": "sub",
+       "en": "Entrance Antiphon",
+       "vi": "Ca Nhập lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When he has arrived at the altar, after making a profound bow with the ministers, the Priest venerates the altar with a kiss and, if appropriate, incenses the cross and the altar. Then, with the ministers, he goes to the chair.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "When the Entrance Chant is concluded, the Priest and the faithful, standing, sign themselves with the Sign of the Cross, while the Priest, facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In the name of the Father, and of the Son, and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, extending his hands, greets the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon, or another minister, may very briefly introduce the faithful to the Mass of the day.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Penitential Act",
+       "vi": "Nghi thức Sám hối",
+       "id": "penitential"
+      },
+      {
+       "k": "pasel"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Penitential Act, to which the Priest invites the faithful, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Brethren (brothers and sisters), let us acknowledge our sins,\nand so prepare ourselves to celebrate the sacred mysteries."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "A brief pause for silence follows.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then all recite together the formula of general confession:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "I confess to almighty God\nand to you, my brothers and sisters,\nthat I have greatly sinned,\nin my thoughts and in my words,\nin what I have done and in what I have failed to do,"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And, striking their breast, they say:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "through my fault, through my fault,\nthrough my most grievous fault;"
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then they continue:",
+       "vi": "",
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "therefore I ask blessed Mary ever-Virgin,\nall the Angels and Saints,\nand you, my brothers and sisters,\nto pray for me to the Lord our God."
+        ]
+       ],
+       "pa": [
+        1
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then says:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Have mercy on us, O Lord."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For we have sinned against you."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Show us, O Lord, your mercy."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": "",
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And grant us your salvation."
+        ]
+       ],
+       "pa": [
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, or a Deacon or another minister, then says the following or other invocations with Kyrie, eleison (Lord, have mercy):",
+       "vi": "",
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You were sent to heal the contrite of heart:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "You came to call sinners:\nChrist, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "You are seated at the right hand of the Father to intercede for us:\nLord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        3
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The absolution by the Priest follows:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God have mercy on us,\nforgive us our sins,\nand bring us to everlasting life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Kyrie",
+       "vi": "Kinh Thương xót",
+       "id": "kyrie",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The “Kyrie, eleison (Lord, have mercy)” invocations follow, unless they have just occurred in a formula of the Penitential Act.",
+       "vi": "",
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ],
+        [
+         "P",
+         "Christ, have mercy."
+        ],
+        [
+         "R",
+         "Christ, have mercy."
+        ],
+        [
+         "P",
+         "Lord, have mercy."
+        ],
+        [
+         "R",
+         "Lord, have mercy."
+        ]
+       ],
+       "pa": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Collect",
+       "vi": "Lời nguyện Nhập lễ",
+       "id": "collect"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all pray in silence with the Priest for a while.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Collect prayer, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Collect of the day",
+       "vi": "Lời nguyện Nhập lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Word",
+       "vi": "Phụng vụ Lời Chúa",
+       "id": "word"
+      },
+      {
+       "k": "r",
+       "en": "Then the reader goes to the ambo and reads the First Reading, while all sit and listen.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "first",
+       "cite": "Hebrews 11:1-2, 8-19",
+       "lang": "EN",
+       "incipit_en": "A reading from the Letter to the Hebrews",
+       "chunks": [
+        [
+         "",
+         "Brothers and sisters:\nFaith is the realization of what is hoped for\nand evidence of things not seen.\nBecause of it the ancients were well attested.",
+         ""
+        ],
+        [
+         "",
+         "By faith Abraham obeyed when he was called to go out to a place\nthat he was to receive as an inheritance;\nhe went out, not knowing where he was to go.\nBy faith he sojourned in the promised land as in a foreign country,\ndwelling in tents with Isaac and Jacob, heirs of the same promise;\nfor he was looking forward to the city with foundations,\nwhose architect and maker is God.\nBy faith he received power to generate,\neven though he was past the normal age\nand Sarah herself was sterile\nfor he thought that the one who had made the promise was trustworthy.\nSo it was that there came forth from one man,\nhimself as good as dead,\ndescendants as numerous as the stars in the sky\nand as countless as the sands on the seashore.",
+         ""
+        ],
+        [
+         "",
+         "All these died in faith.\nThey did not receive what had been promised\nbut saw it and greeted it from afar\nand acknowledged themselves to be strangers and aliens on earth,\nfor those who speak thus show that they are seeking a homeland.\nIf they had been thinking of the land from which they had come,\nthey would have had opportunity to return.\nBut now they desire a better homeland, a heavenly one.\nTherefore, God is not ashamed to be called their God,\nfor he has prepared a city for them.",
+         ""
+        ],
+        [
+         "",
+         "By faith Abraham, when put to the test, offered up Isaac,\nand he who had received the promises was ready to offer his only son,\nof whom it was said,\nThrough Isaac descendants shall bear your name.\nHe reasoned that God was able to raise even from the dead,\nand he received Isaac back as a symbol.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The psalmist or cantor sings or says the Psalm, with the people making the response.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "kind": "psalm",
+       "cite": "Luke 1:69-70, 71-72, 73-75",
+       "lang": "EN",
+       "refrain_en": "Blessed be the Lord the God of Israel; he has come to his people.",
+       "chunks": [
+        [
+         "",
+         "He has raised up for us a mighty savior,\nborn of the house of his servant David.",
+         ""
+        ],
+        [
+         "",
+         "Through his holy prophets he promised of old\nthat he would save us from our sins\nfrom the hands of all who hate us.\nHe promised to show mercy to our fathers\nand to remember his holy covenant.",
+         ""
+        ],
+        [
+         "",
+         "This was the oath he swore to our father Abraham:\nto set us free from the bonds of our enemies,\nfree to worship him without fear,\nholy and righteous in his sight\nall the days of our life.",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "There follows the “Alleluia” or another chant laid down by the rubrics, as the liturgical time requires.",
+       "vi": ""
+      },
+      {
+       "k": "alh",
+       "cite": "John 3:16"
+      },
+      {
+       "k": "alv",
+       "text": "God so loved the world that he gave his only-begotten Son,\nso that everyone who believes in him might have eternal life.",
+       "sung": false
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile, if incense is used, the Priest puts some into the thurible. After this, the Deacon who is to proclaim the Gospel, bowing profoundly before the Priest, asks for the blessing, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Your blessing, Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest says in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Lord be in your heart and on your lips,\nthat you may proclaim his Gospel worthily and well,\nin the name of the Father, and of the Son, ✠ and of the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon signs himself with the Sign of the Cross and replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If, however, a Deacon is not present, the Priest, bowing before the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Cleanse my heart and my lips, almighty God,\nthat I may worthily proclaim your holy Gospel."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, then proceeds to the ambo, accompanied, if appropriate, by ministers with incense and candles. There he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "A reading from the holy Gospel according to Mark."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "and, at the same time, he makes the Sign of the Cross on the book and on his forehead, lips, and breast.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Glory to you, O Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest, incenses the book, if incense is used, and proclaims the Gospel.",
+       "vi": ""
+      },
+      {
+       "k": "lect",
+       "evangelist": "Mark",
+       "kind": "gospel",
+       "cite": "Mark 4:35-41",
+       "lang": "EN",
+       "chunks": [
+        [
+         "",
+         "On that day, as evening drew on, Jesus said to his disciples:\n“Let us cross to the other side.”\nLeaving the crowd, they took Jesus with them in the boat just as he was.\nAnd other boats were with him.\nA violent squall came up and waves were breaking over the boat,\nso that it was already filling up.\nJesus was in the stern, asleep on a cushion.\nThey woke him and said to him,\n“Teacher, do you not care that we are perishing?”\nHe woke up,\nrebuked the wind, and said to the sea, “Quiet! Be still!”\nThe wind ceased and there was great calm.\nThen he asked them, “Why are you terrified?\nDo you not yet have faith?”\nThey were filled with great awe and said to one another,\n“Who then is this whom even wind and sea obey?”",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Gospel, the Deacon, or the Priest, acclaims:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "The Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Praise to you, Lord Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he kisses the book, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Through the words of the Gospel\nmay our sins be wiped away."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "Homily",
+       "vi": "Bài giảng",
+       "id": "homily"
+      },
+      {
+       "k": "r",
+       "en": "Then follows the Homily, which is to be preached by a Priest or Deacon on all Sundays and Holydays of Obligation; on other days, it is recommended.",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "The Liturgy of the Eucharist",
+       "vi": "Phụng vụ Thánh Thể",
+       "id": "eucharist"
+      },
+      {
+       "k": "r",
+       "en": "When all this has been done, the Offertory Chant begins. Meanwhile, the ministers place the corporal, the purificator, the chalice, the pall, and the Missal on the altar.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "It is desirable that the faithful express their participation by making an offering, bringing forward bread and wine for the celebration of the Eucharist and perhaps other gifts to relieve the needs of the Church and of the poor.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Offertory Chant",
+       "partVi": "Ca Dâng lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "offertory"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, standing at the altar, takes the paten with the bread and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe bread we offer you:\nfruit of the earth and work of human hands,\nit will become for us the bread of life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the paten with the bread on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Deacon, or the Priest, pours wine and a little water into the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "By the mystery of this water and wine\nmay we come to share in the divinity of Christ\nwho humbled himself to share in our humanity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest then takes the chalice and holds it slightly raised above the altar with both hands, saying in a low voice:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Blessed are you, Lord God of all creation,\nfor through your goodness we have received\nthe wine we offer you:\nfruit of the vine and work of human hands,\nit will become our spiritual drink."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then he places the chalice on the corporal.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "If, however, the Offertory Chant is not sung, the Priest may speak these words aloud; at the end, the people may acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Blessed be God for ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "After this, the Priest, bowing profoundly, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "With humble spirit and contrite heart\nmay we be accepted by you, O Lord,\nand may our sacrifice in your sight this day\nbe pleasing to you, Lord God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "If appropriate, he also incenses the offerings, the cross, and the altar. A Deacon or other minister then incenses the Priest and the people.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, standing at the side of the altar, washes his hands, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Wash me, O Lord, from my iniquity\nand cleanse me from my sin."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Standing at the middle of the altar, facing the people, extending and then joining his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Pray, brethren (brothers and sisters),\nthat my sacrifice and yours\nmay be acceptable to God,\nthe almighty Father."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people rise and reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "May the Lord accept the sacrifice at your hands\nfor the praise and glory of his name,\nfor our good\nand the good of all his holy Church."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Prayer over the Offerings",
+       "vi": "Lời nguyện Tiến lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says the Prayer over the Offerings, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer over the Offerings of the day",
+       "vi": "Lời nguyện Tiến lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Eucharistic Prayer",
+       "vi": "Kinh Nguyện Thánh Thể",
+       "id": "ep"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest begins the Eucharistic Prayer.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Extending his hands, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, raising his hands, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lift up your hearts."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "We lift them up to the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us give thanks to the Lord our God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "It is right and just."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sursum corda",
+       "text": "℣ Dominus vobiscum. ℟ Et cum spiritu tuo.\n℣ Sursum corda. ℟ Habemus ad Dominum.\n℣ Gratias agamus Domino Deo nostro. ℟ Dignum et iustum est."
+      },
+      {
+       "k": "sub",
+       "en": "Preface",
+       "vi": "Kinh Tiền tụng"
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, continues the Preface.",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Preface of the day",
+       "vi": ""
+      },
+      {
+       "k": "h",
+       "en": "Sanctus",
+       "vi": "Kinh Thánh Thánh Thánh",
+       "id": "sanctus"
+      },
+      {
+       "k": "r",
+       "en": "At the end of the Preface he joins his hands and concludes the Preface with the people, singing or saying aloud:",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "All kneel after the Sanctus.",
+       "vi": "Mọi người quỳ sau kinh Thánh Thánh Thánh."
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Holy, Holy, Holy Lord God of hosts.\nHeaven and earth are full of your glory.\nHosanna in the highest.\nBlessed is he who comes in the name of the Lord.\nHosanna in the highest."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Sanctus",
+       "text": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth. Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.\nBenedictus qui venit in nomine Domini. Hosanna in excelsis."
+      },
+      {
+       "k": "epsel"
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer II",
+       "vi": "Kinh nguyện Thánh Thể II",
+       "id": "ep2",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nthe fount of all holiness."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Make holy, therefore, these gifts, we pray,\nby sending down your Spirit upon them like the dewfall,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and the chalice together, saying:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "so that they may become for us\nthe Body and ✠ Blood of our Lord Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the time he was betrayed\nand entered willingly into his Passion,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took bread and, giving thanks, broke it,\nand gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice\nand, once more giving thanks,\nhe gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "h",
+       "en": "Eucharistic Prayer III",
+       "vi": "Kinh nguyện Thánh Thể III",
+       "id": "ep3",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "The Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "You are indeed Holy, O Lord,\nand all you have created rightly gives you praise,\nfor through your Son our Lord Jesus Christ,\nby the power and working of the Holy Spirit,\nyou give life to all things and make them holy,\nand you never cease to gather a people to yourself,\nso that from the rising of the sun to its setting\na pure sacrifice may be offered to your name."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and, holding them extended over the offerings, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord, we humbly implore you:\nby the same Spirit graciously make holy\nthese gifts we have brought to you for consecration,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands and makes the Sign of the Cross once over the bread and chalice together, saying:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "that they may become the Body and ✠ Blood\nof your Son our Lord Jesus Christ,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "at whose command we celebrate these mysteries."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In the formulas that follow, the words of the Lord should be pronounced clearly and distinctly, as the nature of these words requires.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "For on the night he was betrayed"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the bread and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he himself took bread,\nand, giving you thanks, he said the blessing,\nbroke the bread and gave it to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND EAT OF IT,\n\nFOR THIS IS MY BODY,\nWHICH WILL BE GIVEN UP FOR YOU."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the consecrated host to the people, places it again on the paten, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "r",
+       "en": "After this, he continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "In a similar way, when supper was ended,"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and, holding it slightly raised above the altar, continues:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "he took the chalice,\nand, giving you thanks, he said the blessing,\nand gave the chalice to his disciples, saying:"
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He bows slightly.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "TAKE THIS, ALL OF YOU, AND DRINK FROM IT,\n\nFOR THIS IS THE CHALICE OF MY BLOOD,\nTHE BLOOD OF THE NEW AND ETERNAL COVENANT,\nWHICH WILL BE POURED OUT FOR YOU AND FOR MANY\nFOR THE FORGIVENESS OF SINS.\n\nDO THIS IN MEMORY OF ME."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "He shows the chalice to the people, places it on the corporal, and genuflects in adoration.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "h",
+       "en": "Mystery of Faith",
+       "vi": "Mầu nhiệm Đức tin",
+       "id": "mysterium"
+      },
+      {
+       "k": "r",
+       "en": "Then he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The mystery of faith."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And the people continue, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "We proclaim your Death, O Lord,\nand profess your Resurrection\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "When we eat this Bread and drink this Cup,\nwe proclaim your Death, O Lord,\nuntil you come again."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Save us, Savior of the world,\nfor by your Cross and Resurrection\nyou have set us free."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Mortem tuam",
+       "text": "Mortem tuam annuntiamus, Domine, et tuam resurrectionem confitemur, donec venias."
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, as we celebrate\nthe memorial of his Death and Resurrection,\nwe offer you, Lord,\nthe Bread of life and the Chalice of salvation,\ngiving thanks that you have held us worthy\nto be in your presence and minister to you.\n\nHumbly we pray\nthat, partaking of the Body and Blood of Christ,\nwe may be gathered into one by the Holy Spirit."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "Remember, Lord, your Church,\nspread throughout the world,\nand bring her to the fullness of charity,\ntogether with Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nand all the clergy."
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be added:",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.,\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection.]"
+        ]
+       ],
+       "ep": 2,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "Remember also our brothers and sisters\nwho have fallen asleep in the hope of the resurrection,\nand all who have died in your mercy:\nwelcome them into the light of your face.\n\nHave mercy on us all, we pray,\nthat with the Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith the blessed Apostles,\nand all the Saints who have pleased you throughout the ages,\nwe may merit to be coheirs to eternal life,\nand may praise and glorify you"
+        ]
+       ],
+       "ep": 2,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 2
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through your Son, Jesus Christ."
+        ]
+       ],
+       "ep": 2,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Therefore, O Lord,\nas we celebrate the memorial\nof the saving Passion of your Son,\nhis wondrous Resurrection\nand Ascension into heaven,\nand as we look forward to his second coming,\nwe offer you in thanksgiving\nthis holy and living sacrifice.\n\nLook, we pray,\nupon the oblation of your Church\nand, recognizing the sacrificial Victim\nby whose death you willed to reconcile us to yourself,\ngrant that we,\nwho are nourished by the Body and Blood of your Son and filled with his Holy Spirit,\nmay become one body, one spirit in Christ."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C1",
+         "May he make of us\nan eternal offering to you,\nso that we may obtain an inheritance with your elect,\nespecially with the most Blessed Virgin Mary, Mother of God,\nwith blessed Joseph, her Spouse,\nwith your blessed Apostles and glorious Martyrs\n(with Saint N.: the Saint of the day or Patron Saint)\nand with all the Saints,\non whose constant intercession in your presence\nwe rely for unfailing help."
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "May this Sacrifice of our reconciliation,\nwe pray, O Lord,\nadvance the peace and salvation of all the world.\nBe pleased to confirm in faith and charity\nyour pilgrim Church on earth,\nwith your servant Leo our Pope\nand Joseph our Bishop,\nJoseph and John Baptist his Auxiliary Bishops,\nthe Order of Bishops, all the clergy,\nand the entire people you have gained for your own.\n\nListen graciously to the prayers of this family,\nwhom you have summoned before you:\nin your compassion, O merciful Father,\ngather to yourself all your children\nscattered throughout the world.\n\nTo our departed brothers and sisters\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory"
+        ]
+       ],
+       "ep": 3,
+       "cont": false
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "through Christ our Lord,\nthrough whom you bestow on the world all that is good."
+        ]
+       ],
+       "ep": 3,
+       "cont": true
+      },
+      {
+       "k": "r",
+       "en": "In Masses for the Dead, the following may be said in place of “To our departed brothers and sisters…”:",
+       "vi": "",
+       "ep": 3
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "C2",
+         "[Remember your servant N.\nwhom you have called (today)\nfrom this world to yourself.\nGrant that he (she) who was united with your Son\nin a death like his,\nmay also be one with him in his Resurrection,\nwhen from the earth\nhe will raise up in the flesh those who have died,\nand transform our lowly body\nafter the pattern of his own glorious body.\nTo our departed brothers and sisters, too,\nand to all who were pleasing to you\nat their passing from this life,\ngive kind admittance to your kingdom.\nThere we hope to enjoy for ever\nthe fullness of your glory,\nwhen you will wipe away every tear from our eyes.\nFor seeing you, our God, as you are,\nwe shall be like you for all the ages\nand praise you without end,\nthrough Christ our Lord,\nthrough whom you bestow on the world all that is good.]"
+        ]
+       ],
+       "ep": 3,
+       "cont": false,
+       "opt": true
+      },
+      {
+       "k": "sub",
+       "en": "Concluding Doxology",
+       "vi": "Vinh tụng ca"
+      },
+      {
+       "k": "r",
+       "en": "He takes the chalice and the paten with the host and, raising both, he says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Through him, and with him, and in him,\nO God, almighty Father,\nin the unity of the Holy Spirit,\nall glory and honor is yours,\nfor ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Communion Rite",
+       "vi": "Nghi thức Hiệp lễ",
+       "id": "communion"
+      },
+      {
+       "k": "sub",
+       "en": "The Lord's Prayer",
+       "vi": "Kinh Lạy Cha"
+      },
+      {
+       "k": "r",
+       "en": "After the chalice and paten have been set down, the Priest, with hands joined, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "At the Savior's command\nand formed by divine teaching,\nwe dare to say:"
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He extends his hands and, together with the people, continues:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "With hands extended, the Priest alone continues, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Deliver us, Lord, we pray, from every evil,\ngraciously grant peace in our days,\nthat, by the help of your mercy,\nwe may be always free from sin\nand safe from all distress,\nas we await the blessed hope\nand the coming of our Savior, Jesus Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "He joins his hands.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "The people conclude the prayer, acclaiming:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "For the kingdom,\nthe power and the glory are yours\nnow and for ever."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "The Rite of Peace",
+       "vi": "Nghi thức Chúc bình an"
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands extended, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ,\nwho said to your Apostles:\nPeace I leave you, my peace I give you,\nlook not on our sins,\nbut on the faith of your Church,\nand graciously grant her peace and unity\nin accordance with your will.\nWho live and reign for ever and ever."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest, turned towards the people, extending and then joining his hands, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The peace of the Lord be with you always."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then, if appropriate, the Deacon, or the Priest, adds:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Let us offer each other the sign of peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And all offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity. The Priest gives the sign of peace to a Deacon or minister.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "The Fraction of the Bread",
+       "vi": "Bẻ bánh"
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the host, breaks it over the paten, and places a small piece in the chalice, saying quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May this mingling of the Body and Blood\nof our Lord Jesus Christ\nbring eternal life to us who receive it."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Meanwhile the following is sung or said:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Agnus Dei",
+       "text": "Agnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: miserere nobis.\nAgnus Dei, qui tollis peccata mundi: dona nobis pacem."
+      },
+      {
+       "k": "r",
+       "en": "The invocation may even be repeated several times if the fraction is prolonged. Only the final time, however, is “grant us peace” said.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest, with hands joined, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Lord Jesus Christ, Son of the living God,\nwho, by the will of the Father\nand the work of the Holy Spirit,\nthrough your Death gave life to the world,\nfree me by this, your most holy Body and Blood,\nfrom all my sins and from every evil;\nkeep me always faithful to your commandments,\nand never let me be parted from you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the receiving of your Body and Blood,\nLord Jesus Christ,\nnot bring me to judgment and condemnation,\nbut through your loving mercy\nbe for me protection in mind and body\nand a healing remedy."
+        ]
+       ]
+      },
+      {
+       "k": "sub",
+       "en": "Communion",
+       "vi": "Rước lễ"
+      },
+      {
+       "k": "r",
+       "en": "The Priest genuflects, takes the host and, holding it slightly raised above the paten or above the chalice, while facing the people, says aloud:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Behold the Lamb of God,\nbehold him who takes away the sins of the world.\nBlessed are those called to the supper of the Lamb."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And together with the people he adds once:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "A",
+         "Lord, I am not worthy\nthat you should enter under my roof,\nbut only say the word\nand my soul shall be healed."
+        ]
+       ]
+      },
+      {
+       "k": "lat",
+       "title": "Domine, non sum dignus",
+       "text": "Domine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanabitur anima mea."
+      },
+      {
+       "k": "r",
+       "en": "The Priest, facing the altar, says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Body of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Body of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then he takes the chalice and says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May the Blood of Christ\nkeep me safe for eternal life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And he reverently consumes the Blood of Christ.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "After this, he takes the paten or ciborium and approaches the communicants. The Priest raises a host slightly and shows it to each of the communicants, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Body of Christ."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The communicant replies:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "And receives Holy Communion.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While the Priest is receiving the Body of Christ, the Communion Chant begins.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Communion Antiphon",
+       "vi": "Ca Hiệp lễ"
+      },
+      {
+       "k": "ant",
+       "text": "To be added.",
+       "cite": "",
+       "proper": true,
+       "keep": false
+      },
+      {
+       "k": "r",
+       "en": "When the distribution of Communion is over, the Priest or a Deacon or an acolyte purifies the paten over the chalice and also the chalice itself.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "While he carries out the purification, the Priest says quietly:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "What has passed our lips as food, O Lord,\nmay we possess in purity of heart,\nthat what has been given to us in time\nmay be our healing for eternity."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest may return to the chair. If appropriate, a sacred silence may be observed for a while, or a psalm or other canticle of praise or a hymn may be sung.",
+       "vi": ""
+      },
+      {
+       "k": "sub",
+       "en": "Prayer after Communion",
+       "vi": "Lời nguyện Hiệp lễ"
+      },
+      {
+       "k": "r",
+       "en": "Then, standing at the altar or at the chair and facing the people, with hands joined, the Priest says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "Let us pray."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "All pray in silence with the Priest for a while, unless silence has just been observed. Then the Priest, with hands extended, says the Prayer after Communion, at the end of which the people acclaim:",
+       "vi": ""
+      },
+      {
+       "k": "slot",
+       "who": "P",
+       "en": "Prayer after Communion of the day",
+       "vi": "Lời nguyện Hiệp lễ trong ngày"
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "h",
+       "en": "The Concluding Rites",
+       "vi": "Nghi thức Kết lễ",
+       "id": "end"
+      },
+      {
+       "k": "r",
+       "en": "If they are necessary, any brief announcements to the people follow here.",
+       "vi": ""
+      },
+      {
+       "k": "r",
+       "en": "Then the dismissal takes place. The Priest, facing the people and extending his hands, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "The Lord be with you."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "And with your spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The Priest blesses the people, saying:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "P",
+         "May almighty God bless you,\nthe Father, and the Son, ✠ and the Holy Spirit."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Amen."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Deacon, or the Priest himself, with hands joined and facing the people, says:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go forth, the Mass is ended."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go and announce the Gospel of the Lord."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace, glorifying the Lord by your life."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Or:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "D",
+         "Go in peace."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "The people reply:",
+       "vi": ""
+      },
+      {
+       "k": "v",
+       "lines": [
+        [
+         "R",
+         "Thanks be to God."
+        ]
+       ]
+      },
+      {
+       "k": "r",
+       "en": "Then the Priest venerates the altar as usual with a kiss, as at the beginning. After making a profound bow with the ministers, he withdraws.",
+       "vi": ""
+      },
+      {
+       "k": "song",
+       "partEn": "Recessional",
+       "partVi": "Kết lễ",
+       "title": "",
+       "by": "",
+       "no": "",
+       "pdf": null,
+       "lyrics": "",
+       "part": "recessional"
       }
      ]
     }
