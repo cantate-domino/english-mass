@@ -73,3 +73,17 @@ OX = {
  'yearning':'ˈjɜːnɪŋ','manifest':'ˈmænɪfest','reign':'reɪn','shining':'ˈʃaɪnɪŋ','star':'stɑː(r)','morning':'ˈmɔːnɪŋ',
  'rise':'raɪz','scatter':'ˈskætə(r)','shade':'ʃeɪd','eternal':'ɪˈtɜːnl',
 }
+# O Come, All Ye Faithful / What Child Is This? / Joy to the World (26 Dec 2026)
+OX.update({
+ 'adore':'əˈdɔː(r)','dore':'ˈdɔː(r)','angels':'ˈeɪndʒlz','bethlehem':'ˈbeθlɪhem','born':'bɔːn','choirs':'ˈkwaɪəz',
+ 'citizens':'ˈsɪtɪznz','exultation':'ˌeɡzʌlˈteɪʃn','flesh':'fleʃ',"giv'n":'ɡɪvn','greet':'ɡriːt','highest':'ˈhaɪɪst',
+ 'joyful':'ˈdʒɔɪfl','now':'naʊ','triumphant':'traɪˈʌmfənt','yea':'jeɪ','ap':'ə','pearing':'ˈpɪərɪŋ',
+ 'anthems':'ˈænθəmz','ass':'æs','babe':'beɪb','brings':'brɪŋz','child':'tʃaɪld','christian':'ˈkrɪstʃən','enthrone':'ɪnˈθrəʊn',
+ 'estate':'ɪˈsteɪt','feeding':'ˈfiːdɪŋ','gold':'ɡəʊld','good':'ɡʊd','guard':'ɡɑːd','haste':'heɪst','incense':'ˈɪnsens',
+ 'keeping':'ˈkiːpɪŋ','lap':'læp','laud':'lɔːd','lies':'laɪz','loving':'ˈlʌvɪŋ','mary':'ˈmeəri',"mary's":'ˈmeəriz','mean':'miːn',
+ 'myrrh':'mɜː(r)','own':'əʊn','ox':'ɒks','peasant':'ˈpeznt','pleading':'ˈpliːdɪŋ','shepherds':'ˈʃepədz','silent':'ˈsaɪlənt',
+ 'sinners':'ˈsɪnəz','sleeping':'ˈsliːpɪŋ','such':'sʌtʃ','sweet':'swiːt','watch':'wɒtʃ','what':'wɒt','while':'waɪl','why':'waɪ',
+ 'fields':'fiːldz','floods':'flʌdz','glories':'ˈɡlɔːriz','grace':'ɡreɪs','makes':'meɪks','nature':'ˈneɪtʃə(r)','peat':'ˈpiːt',
+ 'plains':'pleɪnz','prepare':'prɪˈpeə(r)','prove':'pruːv','receive':'rɪˈsiːv','reigns':'reɪnz','repeat':'rɪˈpiːt',
+ 'righteousness':'ˈraɪtʃəsnəs','rocks':'rɒks','room':'ruːm','rules':'ruːlz','songs':'sɒŋz','sounding':'ˈsaʊndɪŋ',
+})

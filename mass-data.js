@@ -1,7 +1,7 @@
 /* English Mass · St. Joseph Convent – ALL the content of both pages (index.html: Mass texts, songs.html: songs & practice).
    Edited with editor.html (or by hand). Structure: days -> items (celebrations) -> blocks. "updated" is shown on both pages. */
 window.LIT_DATA = {
- "updated": "12 Dec 2026, 13:02 (UTC+7)",
+ "updated": "18 Dec 2026, 07:34 (UTC+7)",
  "days": [
   {
    "date": "2026-10-10",
@@ -29624,12 +29624,17 @@ window.LIT_DATA = {
        "k": "song",
        "partEn": "Entrance Chant",
        "partVi": "Ca Nhập lễ",
-       "title": "",
-       "by": "",
-       "no": "",
-       "pdf": null,
+       "title": "O Come, All Ye Faithful",
+       "by": "Adeste Fideles",
+       "no": "ICLA No. 74",
+       "pdf": {
+        "sheet": "sheets/o-come-all-ye-faithful-ipa.png"
+       },
        "lyrics": "",
-       "part": "entrance"
+       "part": "entrance",
+       "youtube": "https://youtu.be/bgypeGHcnw8",
+       "start": 8,
+       "num": 74
       },
       {
        "k": "sub",
@@ -30360,12 +30365,17 @@ window.LIT_DATA = {
        "k": "song",
        "partEn": "Offertory Chant",
        "partVi": "Ca Dâng lễ",
-       "title": "",
-       "by": "",
-       "no": "",
-       "pdf": null,
+       "title": "What Child Is This?",
+       "by": "Greensleeves",
+       "no": "ICLA No. 82",
+       "pdf": {
+        "sheet": "sheets/what-child-is-this-ipa.png"
+       },
        "lyrics": "",
-       "part": "offertory"
+       "part": "offertory",
+       "youtube": "https://youtu.be/cr3W8I20JMY",
+       "start": 14,
+       "num": 82
       },
       {
        "k": "r",
@@ -31855,12 +31865,17 @@ window.LIT_DATA = {
        "k": "song",
        "partEn": "Recessional",
        "partVi": "Kết lễ",
-       "title": "",
-       "by": "",
-       "no": "",
-       "pdf": null,
+       "title": "Joy to the World",
+       "by": "Antioch",
+       "no": "ICLA No. 73",
+       "pdf": {
+        "sheet": "sheets/joy-to-the-world-ipa.png"
+       },
        "lyrics": "",
-       "part": "recessional"
+       "part": "recessional",
+       "youtube": "https://youtu.be/kWG6B_3-3tQ",
+       "start": 10,
+       "num": 73
       }
      ]
     }

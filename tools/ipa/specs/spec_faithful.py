@@ -1,0 +1,10 @@
+LINES=[(209,"O come, all ye faith-ful, joy-ful and tri-um-phant, O come ye, O"),
+ (240,"Sing, choirs of an-gels, sing in ex-ul-ta-tion, Sing, all ye"),
+ (274,"Yea, Lord, we greet Thee, born this hap-py morn-ing, Je-sus to"),
+ (407,"come ye to Beth-le-hem. Come and be-hold him, born the King of"),
+ (436,"cit-i-zens of heav-en a-bove! Glo-ry to God, all glo-ry in the"),
+ (470,"Thee be all glo-ry giv'n. Word of the Fa-ther, now in flesh ap-"),
+ (606,"an-gels. O come, let us a-dore him, O come, let us a-"),
+ (639,"high-est."),
+ (671,"pear-ing."),
+ (807,"dore him, O come, let us a-dore him, Christ, the Lord!")]
