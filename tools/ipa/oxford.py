@@ -87,3 +87,61 @@ OX.update({
  'plains':'pleɪnz','prepare':'prɪˈpeə(r)','prove':'pruːv','receive':'rɪˈsiːv','reigns':'reɪnz','repeat':'rɪˈpiːt',
  'righteousness':'ˈraɪtʃəsnəs','rocks':'rɒks','room':'ruːm','rules':'ruːlz','songs':'sɒŋz','sounding':'ˈsaʊndɪŋ',
 })
+# Angels We Have Heard on High / Go and Tell Everyone (2 Jan 2027); Latin refrain = Church Latin
+OX.update({
+ 'bended':'ˈbendɪd','echoing':'ˈekəʊɪŋ','heard':'hɜːd','inspire':'ɪnˈspaɪə(r)','joyous':'ˈdʒɔɪəs','jubilee':'ˈdʒuːbɪliː',
+ 'knee':'niː','may':'meɪ','newborn':'ˈnjuːbɔːn','prolong':'prəˈlɒŋ','reply':'rɪˈplaɪ','singing':'ˈsɪŋɪŋ','strains':'streɪnz',
+ 'sweetly':'ˈswiːtli','their':'ðeə(r)','tidings':'ˈtaɪdɪŋz','which':'wɪtʃ','whose':'huːz',
+ 'gloria':'ˈɡlɔria','excelsis':'ekˈʃelsis','deo':'ˈdeo',
+ 'blind':'blaɪnd','called':'kɔːld','can':'kæn','do':'duː','downtrodden':'ˈdaʊntrɒdn','every':'ˈevri','everyone':'ˈevriwʌn',
+ 'free':'friː',"i'm":'aɪm','kingdom':'ˈkɪŋdəm','news':'njuːz','part':'ˈpɑːt',"pris'ners":'ˈprɪznəz','sending':'ˈsendɪŋ',
+ 'tell':'tel','they':'ðeɪ','throughout':'θruːˈaʊt','whole':'həʊl','witnesses':'ˈwɪtnəsɪz',
+})
+# We Three Kings / Hark! the Herald Angels Sing (9 Jan 2027)
+OX.update({
+ 'afar':'əˈfɑː(r)','again':'əˈɡen','arise':'əˈraɪz','bearing':'ˈbeərɪŋ','beauty':'ˈbjuːti',"bethlehem's":'ˈbeθlɪhemz',
+ 'bitter':'ˈbɪtə(r)','bleeding':'ˈbliːdɪŋ','breathes':'briːðz','ceasing':'ˈsiːsɪŋ','deity':'ˈdeɪəti','dying':'ˈdaɪɪŋ',
+ 'field':'fiːld','following':'ˈfɒləʊɪŋ','fountain':'ˈfaʊntən','frankincense':'ˈfræŋkɪnsens','gathering':'ˈɡæðərɪŋ',
+ 'gifts':'ɡɪfts','gloom':'ɡluːm','halleluiah':'ˌhælɪˈluːjə','its':'ɪts','mine':'maɪn','moor':'mɔː(r)','most':'məʊst',
+ 'mountain':'ˈmaʊntən','never':'ˈnevə(r)','orient':'ˈɔːriənt','over':'ˈəʊvə(r)','owns':'əʊnz','perfect':'ˈpɜːfɪkt',
+ 'perfume':'ˈpɜːfjuːm','plain':'pleɪn','praising':'ˈpreɪzɪŋ',"pray'r":'preə(r)','proceeding':'prəˈsiːdɪŋ',
+ 'raising':'ˈreɪzɪŋ','replies':'rɪˈplaɪz','royal':'ˈrɔɪəl','sacrifice':'ˈsækrɪfaɪs',"seal'd":'siːld','sighing':'ˈsaɪɪŋ',
+ 'sorrowing':'ˈsɒrəʊɪŋ','stars':'stɑːz','still':'stɪl','stonecold':'ˌstəʊn ˈkəʊld','three':'θriː','tomb':'tuːm',
+ 'traverse':'trəˈvɜːs','westward':'ˈwestwəd','wonder':'ˈwʌndə(r)','worship':'ˈwɜːʃɪp','yonder':'ˈjɒndə(r)',
+ 'adored':'əˈdɔːd','angelic':'ænˈdʒelɪk','die':'daɪ','dwell':'dwel','everlasting':'ˌevəˈlɑːstɪŋ','godhead':'ˈɡɒdhed',
+ 'hark':'hɑːk','healing':'ˈhiːlɪŋ',"heav'nborn":'ˈhevnbɔːn','hold':'ˈhəʊld','hosts':'həʊsts','join':'dʒɔɪn','late':'leɪt',
+ 'lays':'leɪz','man':'mæn','mild':'maɪld','offspring':'ˈɒfsprɪŋ','pleased':'pliːzd','proclaim':'prəˈkleɪm','raise':'reɪz',
+ 'reconciled':'ˈrekənsaɪld',"ris'n":'ˈrɪzn','second':'ˈsekənd','skies':'skaɪz',"th'incarnate":'ðɪnˈkɑːnət','time':'taɪm',
+ 'veiled':'veɪld',"virgin's":'ˈvɜːdʒɪnz','wings':'wɪŋz','womb':'wuːm',
+})
+# Blest Be the Lord (30 Jan 2027)
+OX.update({
+ 'alone':'əˈləʊn','although':'ɔːlˈðəʊ','armor':'ˈɑːmə(r)','arrow':'ˈærəʊ','battle':'ˈbætl','beneath':'bɪˈniːθ','down':'daʊn',
+ 'dwelling':'ˈdwelɪŋ','evil':'ˈiːvl','fallen':'ˈfɔːlən','find':'faɪnd','flies':'flaɪz','foes':'fəʊz','hand':'hænd','harm':'hɑːm',
+ "i'll":'aɪl','need':'niːd','nets':'nets','not':'nɒt','protect':'prəˈtekt','release':'rɪˈliːs','saves':'seɪvz','secure':'sɪˈkjʊə(r)',
+ 'settle':'ˈsetl','shaken':'ˈʃeɪkən','shrink':'ʃrɪŋk','side':'saɪd','soul':'səʊl','strike':'straɪk','strong':'strɒŋ',
+ 'terrors':'ˈterəz','thousand':'ˈθaʊznd','wage':'weɪdʒ','wicked':'ˈwɪkɪd',
+})
+# In Bethlehem / Be Not Afraid (9 & 30 Jan 2027)
+OX.update({
+ "angel's":'ˈeɪndʒlz',"baby's":'ˈbeɪbiz','breathing':'ˈbriːðɪŋ','crib':'krɪb','donkey':'ˈdɒŋki','face':'feɪs','felt':'felt',
+ 'gives':'ɡɪvz','humbly':'ˈhʌmbli',"jesus'":'ˈdʒiːzəsɪz','kept':'kept','kneel':'niːl','knelt':'nelt','labor':'ˈleɪbə(r)',
+ 'lead':'liːd','lowly':'ˈləʊli','manger':'ˈmeɪndʒə(r)','rang':'ræŋ','real':'rɪəl','shines':'ʃaɪnz','shone':'ʃɒn','slept':'slept',
+ 'throne':'θrəʊn','warmed':'wɔːmd','wise':'waɪz',
+ 'afraid':'əˈfreɪd','always':'ˈɔːlweɪz','am':'æm','amid':'əˈmɪd','barren':'ˈbærən','because':'bɪˈkɒz','burning':'ˈbɜːnɪŋ',
+ 'cross':'krɒs','death':'deθ','desert':'ˈdezət','drown':'draʊn','flames':'fleɪmz','follow':'ˈfɒləʊ','foreign':'ˈfɒrən',
+ 'harmed':'hɑːmd','hate':'heɪt','hell':'hel','if':'ɪf','insult':'ɪnˈsʌlt','know':'nəʊ','lands':'lændz','laugh':'lɑːf','live':'lɪv',
+ 'mourn':'mɔːn','pass':'pɑːs','raging':'ˈreɪdʒɪŋ','safety':'ˈseɪfti','speak':'spiːk','theirs':'ðeəz','though':'ðəʊ',
+ 'tongues':'tʌŋz','understand':'ˌʌndəˈstænd','walk':'wɔːk','wander':'ˈwɒndə(r)','waters':'ˈwɔːtəz','weep':'wiːp','words':'wɜːdz',
+})
+# Away in a Manger (9 Jan 2027)
+OX.update({
+ 'asleep':'əˈsliːp','awakes':'əˈweɪks','away':'əˈweɪ','baby':'ˈbeɪbi','bed':'bed','care':'keə(r)','cattle':'ˈkætl',
+ 'children':'ˈtʃɪldrən','close':'kləʊs','cradle':'ˈkreɪdl','crying':'ˈkraɪɪŋ','dear':'dɪə(r)','fit':'fɪt','hay':'heɪ','head':'hed',
+ 'lay':'leɪ','little':'ˈlɪtl','looked':'lʊkt','lowing':'ˈləʊɪŋ','sky':'skaɪ','stay':'steɪ','tender':'ˈtendə(r)','there':'ðeə(r)','till':'tɪl',
+})
+# Bind Us Together (23 Jan 2027)
+OX.update({
+ 'body':'ˈbɒdi','branches':'ˈbrɑːntʃɪz','broken':'ˈbrəʊkən','cannot':'ˈkænɒt','cords':'kɔːdz','host':'həʊst','invites':'ɪnˈvaɪts',
+ 'many':'ˈmeni','only':'ˈəʊnli','together':'təˈɡeðə(r)','vine':'vaɪn',
+})

@@ -1,5 +1,5 @@
 """python tools/ipa/ipa_sheet.py sheets/<song>.png sheets/<song>-ipa.png spec_<name>  (needs pytesseract + tesseract)
-Optional HL={verse:[y,...]} in a spec writes <song>-v<verse>-ipa.png with that verse highlighted.
+Optional EXTRA={y:[(x0,x1,"syllable"),...]} adds syllables OCR missed. Optional HL={verse:[y,...]} in a spec writes <song>-v<verse>-ipa.png with that verse highlighted.
 ipa_sheet.py SRC OUT SPEC_MODULE — writes Oxford (BrE) IPA + linking marks under each lyric line.
 SPEC: LINES=[(y_approx, "hyphen-ated lyric text"), ...]; IPA from oxford.py OX dict (strong forms)."""
 import sys, re, importlib, difflib, pytesseract
@@ -35,6 +35,9 @@ def band_tokens(y):
             pw = w * max(1, len(p)) / n
             if norm(p): toks.append(dict(x0=cx, x1=cx + pw, t=norm(p), top=top, bot=top + h))
             cx += pw
+    if y in getattr(S, 'MANUAL', {}): toks = []   # MANUAL={y:[(x0,x1,"syllable"),...]} replaces OCR for that line
+    for (ex0, ex1, et) in getattr(S, 'EXTRA', {}).get(y, []) + getattr(S, 'MANUAL', {}).get(y, []):   # tokens OCR missed: (x0, x1, text) for the line at y
+        toks.append(dict(x0=ex0, x1=ex1, t=norm(et), top=y, bot=y + 22))
     return sorted(toks, key=lambda t: t['x0'])
 
 def align(syl, toks):
@@ -98,6 +101,7 @@ for y, text in S.LINES:
         if r >= H: break
         dark = sum(1 for x in range(0, W, 1) if gl.getpixel((x, r)) < 245 and not vline(gl, x, r))
         if best is None or dark < best[0]: best = (dark, r)
+    if y in getattr(S, 'CUT', {}): best = (0, S.CUT[y])   # CUT={y:row} forces where the IPA strip goes (lines that overlap another)
     plan.append(dict(y=top, cut=best[1], words=words, spans=spans)); print('   bot', bot, 'cut', best)
     print(f'{y}->{top:.0f} matched {len(known)}/{len(flat)}  {text[:50]}')
 plan.sort(key=lambda p: p['cut'])

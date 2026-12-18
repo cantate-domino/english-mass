@@ -1,0 +1,12 @@
+LINES=[(256,"We three Kings of O-ri-ent are; bear-ing gifts, we tra-verse a-far,"),
+ (296,"Born a King on Beth-le-hem's plain, gold I bring, to crown him a-gain,"),
+ (332,"Frank-in-cense to of-fer have I, in-cense owns a De-i-ty nigh,"),
+ (366,"Myrrh is mine, its bit-ter per-fume, breathes a life of gath-er-ing gloom;"),
+ (404,"Glo-rious now be-hold Him a-rise, King and God and Sac-ri-fice,"),
+ (569,"field and foun-tain, moor and moun-tain, fol-low-ing yon-der stars."),
+ (609,"King for-ev-er, ceas-ing nev-er, ov-er us all to reign."),
+ (645,"pray'r and prais-ing, all are rais-ing, wor-ship Him, God most high."),
+ (681,"sor-rowing, sigh-ing, bleed-ing, dy-ing, seal'd in the stone-cold tomb."),
+ (718,"Hal-le-lu-iah, Hal-le-lu-iah, Earth to heav'n re-plies."),
+ (884,"O, Star of won-der, star of night, star with roy-al beau-ty bright,"),
+ (1040,"west-ward lead-ing, still pro-ceed-ing, guide us to Thy per-fect light.")]

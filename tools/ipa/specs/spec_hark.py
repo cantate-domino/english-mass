@@ -1,0 +1,10 @@
+LINES=[(209,"Hark! The her-ald an-gels sing: \"Glo-ry to the new-born King. Peace on earth, and"),
+ (250,"Christ, by high-est heav'n a-dored, Christ, the ev-er-last-ing Lord; late in time, be-"),
+ (288,"Hail the heav'n-born Prince of Peace! Hail the Sun of Righ-teous-ness. Light and life to"),
+ (441,"mer-cy mild, God and sin-ners rec-on-ciled!\" Joy-ful, all ye na-tions, rise,"),
+ (479,"hold him come, off-spring of a vir-gin's womb. Veiled in flesh the God-head see!"),
+ (518,"all he brings, ris'n with heal-ing in his wings. Mild he lays his glo-ry by,"),
+ (667,"join the tri-umph of the skies; with an-gel-ic hosts pro-claim: \"Christ is born in Beth-le-hem!\""),
+ (706,"Hail th'in-car-nate De-i-ty! Pleased as man with us to dwell; Je-sus, our Em-man-u-el!"),
+ (746,"born that we no more may die, born to raise us from the earth, born to give us sec-ond birth."),
+ (896,"Hark! the her-ald an-gels sing, \"Glo-ry to the new-born King.\"")]
